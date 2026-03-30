@@ -13,7 +13,7 @@ Team _______
 | Jenifa Joseph | Debug Mode Information Disclosure | jenifa_debug_exposure |
 | Beatriz Ferreira | _______ | _______ |
 | Leticia Rodrigues | _______ | _______ |
-| Ricardo Lima | _______ | _______ |
+| Ricardo Lima | Insecure Direct Object Reference (IDOR) on /users endpoint | ricardo_idor_users |
 | Daniel Alvarez | _______ | _______ |
 
 ## Videos
