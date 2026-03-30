@@ -12,7 +12,7 @@ Team _______
 | Beatriz Ferreira | _______ | _______ |
 | Leticia Rodrigues | _______ | _______ |
 | Ricardo Lima | _______ | _______ |
-| Daniel Alvarez | _______ | _______ | 
+| Daniel Alvarez | _______ | _______ |
 
 ## Videos
 
