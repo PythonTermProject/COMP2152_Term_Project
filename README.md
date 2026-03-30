@@ -1,14 +1,14 @@
 # COMP2152 — Term Project: CTF Bug Bounty
 
 ## Team Name
-<!-- Replace with your team name -->
+Bug Bounty Squad
 Team _______
 
 ## Team Members
 
 | Member | Vulnerability Found | Branch Name |
 |--------|-------------------|-------------|
-| _______ | _______ | _______ |
+| Jenifa Joseph | Directory Listing / Sensitive File Exposre |jenifa_directory_listing |
 | _______ | _______ | _______ |
 | _______ | _______ | _______ |
 

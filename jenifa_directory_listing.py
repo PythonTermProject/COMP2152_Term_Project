@@ -1,29 +1,29 @@
 # COMP2152 - Term Project
 # Jenifa Joseph (101571040)
-# Vunerability: Anonymous FTP Access
+# Vunerability: Directory Listing (Exposed Files and Directories)
 
 "========================================================================"
-"Vulnerability: Anonymous FTP Access"
+"Vulnerability: Directory Listing (Exposed Files and Directories)"
 "========================================================================"
 
-import socket
+import urllib.request
 
-target = "ftp.0x10.cloud"
-port = 2121
+url = "https://files.0x10.cloud/"
 
-try:
-    sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-    sock.settimeout(2)
-    result = sock.connect_ex((target, port))
-    if result == 0:
-        print(f"\n[!] VULNERABILITY FOUND")
-        print(f"Port {port} (FTP) is OPEN on {target}")
-        print(f"FTP allows anonymous access, which can be a security risk.")
+try: 
+    print(f"Checking: {url}")
+    response = urllib.request.urlopen(url, timeout=5)
+    html = response.read().decode('utf-8', errors='ignore')
+    print(f"Status: {response.status}")
+
+    if "Index of" in html:
+        print("VULNERABILITY: Directory listing is enabled!")
+        print("Sensitive files are exposed: .env, config.php, backup/, secret/")
+        print("Risk: Attackers can access sensitive information and files.")
     else:
-        print(f"\n[OK] Port {port} is closed on {target}")  
-    sock.close()   
-except Exception as e:
-    print(f"ERROR: {e}")     
+        print("OK: No directory listing found.")
 
+except Exception as e:
+    print(f"Error: {e}")            
 
 
