@@ -10,6 +10,7 @@ Team _______
 |--------|-------------------|-------------|
 | Jenifa Joseph | Directory Listing / Sensitive File Exposre | jenifa_directory_listing |
 | Jenifa Joseph | DNS Zone Transfer (AXFR) Information Exposure | jenifa_dns_zone_transfer |
+| Jenifa Joseph | Debug Mode Information Disclosure | jenifa_debug_exposure |
 | Beatriz Ferreira | _______ | _______ |
 | Leticia Rodrigues | _______ | _______ |
 | Ricardo Lima | _______ | _______ |
