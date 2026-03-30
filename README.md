@@ -9,8 +9,10 @@ Team _______
 | Member | Vulnerability Found | Branch Name |
 |--------|-------------------|-------------|
 | Jenifa Joseph | Directory Listing / Sensitive File Exposre |jenifa_directory_listing |
-| _______ | _______ | _______ |
-| _______ | _______ | _______ |
+| Beatriz Ferreira | _______ | _______ |
+| Leticia Rodrigues | _______ | _______ |
+| Ricardo Lima | _______ | _______ |
+| Daniel Alvarez | _______ | _______ | 
 
 ## Videos
 
