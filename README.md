@@ -1,7 +1,7 @@
 # COMP2152 — Term Project: CTF Bug Bounty
 
 ## Team Name
-Bug Bounty Squad
+## Bug Bounty Squad
 Team _______
 
 ## Team Members
