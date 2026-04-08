@@ -10,7 +10,7 @@ Team _______
 |--------|-------------------|-------------|
 | Jenifa Joseph | DNS Zone Transfer (AXFR) Information Exposure | jenifa_dns_zone_transfer |
 | Beatriz Ferreira | _______ | _______ |
-| Leticia Rodrigues | _______ | _______ |
+| Leticia Rodrigues |Public exposure of VPN configuratio | leticia_vpn_exposure |
 | Ricardo Lima | Insecure Direct Object Reference (IDOR) on /users endpoint | ricardo_idor_users |
 | Daniel Alvarez | _______ | _______ |
 
