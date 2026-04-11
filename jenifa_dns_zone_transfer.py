@@ -1,6 +1,6 @@
 # COMP2152 Term Project
 # Jenifa Joseph (101571040)
-# Vulnerability: DNS Zone Transfer (AXFR) is enabled and should be restricted
+# Vulnerability: DNS Zone Transfer (AXFR) is enabled and should be restricted!
 
 import urllib.request
 
