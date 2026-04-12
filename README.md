@@ -10,7 +10,7 @@ Team _______
 |--------|-------------------|-------------|
 | Jenifa Joseph | DNS Zone Transfer (AXFR) Information Exposure | jenifa_dns_zone_transfer |
 | Beatriz Ferreira | SQL Injection | beatriz-sql-injection |
-| Leticia Rodrigues | _______ | _______ |
+| Leticia Rodrigues |Public exposure of VPN configuratio | leticia_vpn_exposure |
 | Ricardo Lima | Insecure Direct Object Reference (IDOR) on /users endpoint | ricardo_idor_users |
 | Daniel Alvarez | _______ | _______ |
 
@@ -18,7 +18,7 @@ Team _______
 
 Each team member records a short video (max 3 minutes) explaining their vulnerability. Add your YouTube links below:
 
-- Member 1: https://youtube.com/watch?v=_______
+- Jenifa Joseph: https://youtu.be/0wAGsyE_-k0
 - Member 2: https://youtube.com/watch?v=_______
 - Member 3: https://youtube.com/watch?v=_______
 
