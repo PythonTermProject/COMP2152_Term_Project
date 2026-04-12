@@ -19,7 +19,7 @@ Team _______
 Each team member records a short video (max 3 minutes) explaining their vulnerability. Add your YouTube links below:
 
 - Jenifa Joseph: https://youtu.be/0wAGsyE_-k0
-- Member 2: https://youtube.com/watch?v=_______
+- Beatriz Ferreira: https://youtu.be/sBpQvTsnX60
 - Member 3: https://youtube.com/watch?v=_______
 
 ## Target
