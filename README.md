@@ -21,6 +21,7 @@ Each team member records a short video (max 3 minutes) explaining their vulnerab
 - Jenifa Joseph: https://youtu.be/0wAGsyE_-k0
 - Beatriz Ferreira: https://youtu.be/sBpQvTsnX60
 - Leticia Rodrigues: https://youtu.be/EDslD0mCKjQ
+- Ricardo Lima: https://youtu.be/M1LMW0NUdNg
 
 ## Target
 
