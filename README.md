@@ -20,7 +20,7 @@ Each team member records a short video (max 3 minutes) explaining their vulnerab
 
 - Jenifa Joseph: https://youtu.be/0wAGsyE_-k0
 - Beatriz Ferreira: https://youtu.be/sBpQvTsnX60
-- Member 3: https://youtube.com/watch?v=_______
+- Leticia Rodrigues: https://youtu.be/EDslD0mCKjQ
 
 ## Target
 
