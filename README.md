@@ -12,7 +12,7 @@ Team _______
 | Beatriz Ferreira | SQL Injection | beatriz-sql-injection |
 | Leticia Rodrigues |Public exposure of VPN configuratio | leticia_vpn_exposure |
 | Ricardo Lima | Insecure Direct Object Reference (IDOR) on /users endpoint | ricardo_idor_users |
-| Daniel Alvarez | _______ | _______ |
+| Daniel Alvarez | server side request forgery | daniel_server_side_request_forgery |
 
 ## Videos
 
