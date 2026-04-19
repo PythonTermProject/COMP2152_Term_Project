@@ -5,6 +5,7 @@
 
 import urllib.request
 
+
 try:
     # sending just an apostrophe breaks the SQL query
     # because the server puts the input directly into the query without sanitizing it
